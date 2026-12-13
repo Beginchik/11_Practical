@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practical English 6 · Is there a bank near here?</title>
+  <link rel="stylesheet" href="css/lesson.css">
+  <script defer src="js/lesson.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <img src="assets/brand/to-be-english-logo.png" alt="To Be English">
+  <strong>Practical English 6</strong>
+</header>
+<div class="layout">
+  <nav aria-label="Lesson screens">
+    <a href="#start">Overview</a><a href="#warm-up">Warm-up</a><a href="#places">Places on a map</a><a href="#directions">Giving directions</a>
+    <a href="#hotel">Jenny’s hotel</a><a href="#phrases">Useful words and phrases</a><a href="#partners">Partner maps</a><a href="#practice">Homework</a>
+  </nav>
+  <main>
+    <section id="start" class="screen">
+      <div class="hero">
+        <h1 class="visually-hidden">Is there a bank near here?</h1>
+        <img class="welcome-cover" src="assets/pictures/welcome.png" alt="Asking and giving directions. Two people follow a route to the bank, past a café and a post office.">
+        <div class="welcome-actions">
+          <p>Ask where a place is, follow directions on a map and help a partner find their way.</p>
+          <div class="welcome-links"><a class="action" href="#warm-up">Start the lesson →</a><button type="button" class="action vocabulary-link" id="overview-vocabulary-toggle" aria-expanded="false" aria-controls="overview-vocabulary">Useful words and phrases</button></div>
+        </div>
+      </div>
+      <article id="overview-vocabulary" hidden><h2>Useful words and phrases</h2><p class="task">Click a word or phrase to see its meaning and examples.</p><div id="overview-vocabulary-list" class="useful-vocabulary"></div></article>
+    </section>
+    <section id="warm-up" class="screen">
+      <h1>Warm-up</h1>
+      <article><h2>1. Yesterday in town</h2><p class="task">Choose the past form in each sentence.</p><div id="warm-past" class="fields"></div></article>
+      <article><h2>2. Ask about yesterday</h2><p class="task">Choose the correct question or short answer.</p><div id="warm-questions" class="fields"></div></article>
+      <article class="directions-stage">
+        <h2>3. Which phrases can help?</h2>
+        <div class="directions-scene"><img src="assets/pictures/warm-up-town.jpg" alt="A traveller looks at a map in an unfamiliar town.">
+          <div><p>You are in a new town. You need to find the station.</p><p class="task">Choose the phrases you can say to ask a stranger for help or thank them.</p></div>
+        </div>
+        <div id="warm-help-options" class="warm-options" role="group" aria-label="Phrases for asking for help"></div>
+        <button type="button" class="action" id="warm-help-check">Check phrases</button>
+        <p id="warm-help-status" role="status"></p>
+      </article>
+      <article class="directions-stage">
+        <h2>4. Build the dialogue</h2>
+        <div class="directions-scene"><img src="assets/pictures/warm-up-dialogue.jpg" alt="A local person points down the street to help a traveller.">
+          <div><p class="task">Click the lines in order to build the conversation. To change the order, click a line on the right to move it back.</p></div>
+        </div>
+        <div class="warm-dialogue-grid">
+          <section aria-labelledby="warm-available-title"><h3 id="warm-available-title">Lines to choose</h3><div id="warm-dialogue-options"></div></section>
+          <section aria-labelledby="warm-ordered-title"><h3 id="warm-ordered-title">Your dialogue</h3><ol id="warm-dialogue-order"></ol></section>
+        </div>
+        <div class="welcome-links"><button type="button" class="action" id="warm-dialogue-check">Check order</button><button type="button" class="action vocabulary-link" id="warm-dialogue-reset">Start again</button></div>
+        <p id="warm-dialogue-status" role="status"></p>
+        <p id="warm-dialogue-speak" hidden><strong>In pairs:</strong> Read the dialogue aloud. Swap roles and ask for a different place.</p>
+      </article>
+    </section>
+    <section id="places" class="screen">
+      <h1>Places on a map</h1>
+      <article><h2>Prepositions of place</h2><p class="task">Listen and repeat. Click a phrase to open its word card.</p>
+        <audio controls preload="none" aria-label="11.14 Prepositions of place" src="assets/audio/EF_5e_Beginner_SB_11.14_new.mp3"></audio>
+        <div id="place-cards" class="cards"></div>
+      </article>
+      <article><h2>Find places A–D</h2><p class="task">Listen. Select a place name, then click its location (A–D) on the map.</p>
+        <audio controls preload="none" aria-label="11.15 Places on the map" src="assets/audio/EF_5e_Beginner_SB_11.15_new.mp3"></audio>
+        <div id="town-choices" class="town-choices" role="group" aria-label="Place names"></div><p id="town-selection" class="town-selection" role="status">Choose a place name to start.</p>
+        <div class="town-scroll" tabindex="0" role="region" aria-label="Interactive town map. Scroll sideways to see the whole map on a small screen.">
+          <div class="town-plan">
+            <div class="town-stop hospital">Hospital</div><div class="town-stop station">Train station</div><div class="town-stop hotel">Hotel</div>
+            <div class="town-stop parking">Car park</div><div class="town-stop bank">Bank</div><div class="town-stop gym">Gym</div><div class="town-stop school">School</div>
+            <div class="town-stop factory">Factory</div><div class="town-stop restaurant">Italian restaurant</div><div class="town-stop cinema">Cinema</div><div class="town-stop market">Supermarket</div><div class="town-stop books">Bookshop</div>
+            <div class="street north">North Street</div><div class="street king">King Street</div><div class="street south">South Street</div>
+            <div class="street east">East Road</div><div class="street london">London Road</div><div class="street school-road">School Road</div>
+            <div class="tree-row" aria-hidden="true"></div><div class="park-path" aria-hidden="true"></div><div id="map-answers"></div>
+          </div>
+        </div>
+        <button type="button" class="action" id="check-town">Check the places</button> <button type="button" class="action town-reset" id="reset-town">Clear matches</button>
+        <p id="town-feedback" role="status"></p>
+      </article>
+      <article><h2>Sentence rhythm and polite intonation</h2><p class="task">Listen and repeat. Copy the rhythm and polite intonation. Then choose another place and practise in pairs.</p>
+        <audio controls preload="none" aria-label="11.16 Asking about a bank" src="assets/audio/EF_5e_Beginner_SB_11.16_new.mp3"></audio>
+        <div class="dialogue"><p><b>A</b><span><strong>Excuse</strong> me. Is there a <strong>bank near here</strong>?</span></p>
+        <p><b>B</b><span><strong>Yes</strong>, there’s <strong>one</strong> on the <strong>corner</strong> of King Street and East Road.</span></p>
+        <p><b>A</b><span><strong>Thank you.</strong></span></p></div>
+      </article>
+    </section>
+    <section id="directions" class="screen">
+      <h1>Giving directions</h1>
+      <article><h2>Match the arrows</h2><p class="task">Choose a direction for each arrow. Listen and check. Then listen again and repeat.</p>
+        <div id="arrows" class="cards"></div>
+        <audio controls preload="none" aria-label="11.17 Directions" src="assets/audio/EF_5e_Beginner_SB_11.17_new.mp3"></audio>
+      </article>
+      <article><h2>Which bank does Rob go to?</h2><p class="task">Watch Part 1 and follow Rob’s route from the dot on the map. Choose A, B or C.</p>
+        <video controls playsinline preload="metadata" aria-label="Asking for and giving directions Part 1" src="assets/videos/ef5e_beg_pe6_1.mp4"></video>
+        <img class="map bank-map" src="assets/pictures/banks.png" alt="From Rob’s starting point, bank A is west and south, B is west and one block north, C is east and two blocks north.">
+        <div id="bank-first" class="fields"></div>
+        <p class="task">Practise the conversation with a partner. Then swap roles.</p>
+        <div class="dialogue"><p><b>Rob</b><span>Excuse me. Is there a cash machine near here?</span></p><p><b>Woman</b><span>Yes. There’s one at Barclays Bank.</span></p><p><b>Rob</b><span>Sorry, where is that?</span></p><p><b>Woman</b><span>Turn left and go straight on. Then turn right and it’s on the right.</span></p><p><b>Rob</b><span>Thanks very much.</span></p><p><b>Woman</b><span>You’re welcome.</span></p></div>
+      </article>
+      <article><h2>Where does Rob go next?</h2><p class="task">Watch Part 2. Use the same map and choose the next bank.</p>
+        <video controls playsinline preload="metadata" aria-label="Asking for and giving directions Part 2" src="assets/videos/ef5e_beg_pe6_2.mp4"></video>
+        <details class="map-reference"><summary>Show the bank map again</summary><img class="map bank-map" src="assets/pictures/banks.png" alt="Map showing banks A, B and C and the starting point."></details><div id="bank-next" class="fields"></div>
+      </article>
+    </section>
+    <section id="hotel" class="screen">
+      <h1>Where’s Jenny’s hotel?</h1>
+      <article><p class="task">Watch the video. Why is Rob phoning Jenny?</p>
+        <video controls playsinline preload="metadata" aria-label="Where’s Jenny’s hotel?" src="assets/videos/ef5e_beg_pe6_3.mp4"></video>
+        <label for="reason">Why is Rob phoning Jenny?</label><textarea id="reason" data-save rows="2"></textarea>
+        <p class="task">Watch again and complete the hotel notes.</p>
+        <div id="hotel-notes" class="notes"></div>
+        <label for="agreement">What do Rob and Jenny agree to do?</label><textarea id="agreement" data-save rows="2"></textarea>
+      </article>
+    </section>
+    <section id="phrases" class="screen">
+      <h1>Useful words and phrases</h1>
+      <article><h2>Vocabulary</h2><p class="task">Click a word or phrase to see its meaning and examples.</p><div id="useful-vocabulary" class="useful-vocabulary"></div></article>
+      <article><p class="task">Watch and repeat the useful phrases. Then say each phrase without looking at the list.</p>
+        <video controls playsinline preload="metadata" aria-label="Useful phrases" src="assets/videos/ef5e_beg_pe6_4.mp4"></video>
+        <details open><summary>Useful phrases list</summary><ul id="phrase-list"></ul></details>
+      </article>
+      <article><h2>Lesson instructions</h2><ul><li><button type="button" class="word" data-word="follow">Follow</button> Rob’s route.</li><li><button type="button" class="word" data-word="swap">Swap</button> roles.</li><li><button type="button" class="word" data-word="mark">Mark</button> the places on the map.</li></ul></article>
+    </section>
+    <section id="partners" class="screen">
+      <h1>Excuse me. Can you help me?</h1>
+      <article><p class="task">Choose Student A or Student B. Keep your map private. Ask and give directions, then mark the places on your map.</p>
+        <div class="roles"><button type="button" class="action" data-role="a" aria-controls="role-a" aria-pressed="false">Student A</button><button type="button" class="action" data-role="b" aria-controls="role-b" aria-pressed="false">Student B</button></div>
+        <div id="role-a" class="role-panel" hidden><h2>Student A</h2><img class="map" src="assets/pictures/student-a.png" alt="Student A map. Building 1 is north of North Street, 2 is between West Road and East Road above South Street, and 3 is just east of the starting point.">
+        <ol><li>Ask B for directions to the bus station. Mark it on the map.</li><li>Give B directions to the university.</li><li>Ask for the Park Hotel and the phone shop. Mark them.</li><li>Give directions to the sports centre and the shoe factory.</li></ol><div id="a-answers" class="fields"></div></div>
+        <div id="role-b" class="role-panel" hidden><h2>Student B</h2><img class="map" src="assets/pictures/student-b.png" alt="Student B map. Building 1 is north of North Street and west of West Road, 2 is just south of North Street on the west, and 3 is east of East Road above South Street.">
+        <ol><li>Give A directions to the bus station.</li><li>Ask for the university and mark it on the map.</li><li>Give directions to the Park Hotel and the phone shop.</li><li>Ask for the sports centre and the shoe factory. Mark them.</li></ol><div id="b-answers" class="fields"></div></div>
+        <blockquote>Excuse me. Where’s the bus station, please?</blockquote>
+      </article>
+    </section>
+    <section id="practice" class="screen">
+      <h1>Homework</h1>
+      <article><h2>Vocabulary · Prepositions of place</h2>
+        <p class="task">Look at the pictures and complete the words and phrases.</p>
+        <div id="wb-prepositions" class="cards"></div>
+      </article>
+      <article><h2>Where is it?</h2>
+        <p class="task">Look at the map and complete the answers.</p>
+        <div class="wb-map-wrap" tabindex="0" role="region" aria-label="Homework town map">
+          <div class="wb-map">
+            <div class="wb-road" style="--x:0%;--y:28%;--w:100%;--h:8%">Park Road</div>
+            <div class="wb-road" style="--x:0%;--y:70%;--w:100%;--h:8%">Station Road</div>
+            <div class="wb-road vertical" style="--x:12%;--y:0%;--w:7%;--h:100%">River Street</div>
+            <div class="wb-road vertical" style="--x:62%;--y:0%;--w:7%;--h:100%">East Street</div>
+            <div class="wb-place" style="--x:38%;--y:19%">School</div>
+            <div class="wb-place" style="--x:55%;--y:19%">Post office</div>
+            <div class="wb-place green" style="--x:76%;--y:19%">Park</div>
+            <div class="wb-place" style="--x:91%;--y:19%">Supermarket</div>
+            <div class="wb-place" style="--x:28%;--y:44%">Cinema</div>
+            <div class="wb-place" style="--x:42%;--y:44%">Bank</div>
+            <div class="wb-place" style="--x:55%;--y:44%">Chemist’s</div>
+            <div class="wb-place" style="--x:76%;--y:44%">Hospital</div>
+            <div class="wb-place" style="--x:76%;--y:55%">Café</div>
+            <div class="wb-place" style="--x:76%;--y:65%">Gym</div>
+            <div class="wb-place" style="--x:27%;--y:64%">Italian restaurant</div>
+            <div class="wb-place" style="--x:43%;--y:64%">Bookshop</div>
+            <div class="wb-place" style="--x:55%;--y:64%">Museum</div>
+            <div class="wb-place start" style="--x:43%;--y:89%">Hotel · Start ↑</div>
+            <div class="wb-place" style="--x:76%;--y:89%">Train station</div>
+          </div>
+        </div>
+        <div id="wb-location"></div>
+      </article>
+      <article><h2>Asking for and giving directions</h2>
+        <p class="task">Look at the map again. Start at the hotel, facing Station Road. Complete the conversations.</p>
+        <a href="#practice" id="wb-show-map">Show the map</a>
+        <div id="wb-directions"></div>
+      </article>
+      <article><h2>Useful phrases</h2>
+        <img class="wb-scene" src="assets/pictures/homework-directions.jpg" alt="A person uses a phone map while asking someone for directions.">
+        <p class="task">Complete the conversations with a phrase from the list.</p>
+        <div id="wb-phrase-bank" class="wb-phrase-bank"></div>
+        <div id="wb-phrases"></div>
+      </article><article><h2>Check the route language</h2><p class="task">Look at this map. Choose the words that complete each sentence.</p><img class="map" src="assets/pictures/homework_map.png" alt="Town map showing East Road, King Street, the bank, the cinema and nearby shops."><div id="route-review" class="fields"></div></article>
+      <article><h2>Write directions</h2><p class="task">Choose a place on the town map. Write a short conversation with a polite question, two directions and a thank-you.</p>
+      <img class="map" src="assets/pictures/homework_map.png" alt="Town map for practising directions.">
+      <label for="homework">Your conversation</label><textarea id="homework" data-save rows="6"></textarea><p id="save-status" role="status"></p></article>
+    </section>
+  <nav class="lesson-footer" aria-label="Previous and next screens"><a id="lesson-prev" hidden></a><a id="lesson-next" hidden></a></nav>
+  </main>
+</div>
+<dialog id="word-card" aria-labelledby="word-title">
+  <form method="dialog"><button class="close" aria-label="Close word card">×</button></form>
+  <h2 id="word-title"></h2><p id="word-ipa"></p><p id="word-definition"></p><ul id="word-examples"></ul>
+  <button type="button" class="action" id="translation-toggle" aria-controls="word-translation" aria-expanded="false">Show translation</button><p id="word-translation" lang="ru" hidden></p>
+</dialog>
+<noscript>Enable JavaScript to use the lesson navigation and exercises.</noscript>
+</body>
+</html>
